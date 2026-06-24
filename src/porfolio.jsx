@@ -71,13 +71,9 @@ export default function Porfolio() {
               dashboard
             </p>
             <div className="image">
-              <video
-                src={images.cardgif}
-                autoPlay
-                loop
-                muted
-                playsInline
-              />{" "}
+              <div className="video-wrapper">
+                <video src={images.cardgif} autoPlay loop muted playsInline />
+              </div>
             </div>
             <div className="image">
               <img src={images.homePagePhoto} alt="Home Page" />
